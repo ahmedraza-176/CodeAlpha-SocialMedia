@@ -106,3 +106,19 @@ MongoDB Collections:
 **Project:** SocialHub  
 **Internship:** CodeAlpha – Full Stack Development  
 **Technology:** MERN Stack
+## Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### User Profile
+![Profile](screenshots/profile.png)
+
+### Create Post
+![Create Post](screenshots/create-post.png)
+
+### Comments
+![Comments](screenshots/comments.png)
+
+### Follow System
+![Follow](screenshots/follow.png)
